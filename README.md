@@ -8,7 +8,10 @@ sensor, then three optimizers (random, grid, Bayesian) race to match a hidden co
  sdl_class_demo.ipynb  <-->  MQTT broker (cloud)  <-->  Wokwi tab: ESP32 + LED ring + OLED
 ```
 
-## Quick start
+**Have the real board?** Use the USB version instead: one cable, no Wi-Fi, no broker, no
+passwords. See [USB_SETUP.md](USB_SETUP.md).
+
+## Quick start (simulated board in Wokwi)
 
 Ask the instructor for two things (they are not in this repository): the **Wokwi project
 link** and the **broker settings** (host, user, password).
@@ -46,6 +49,11 @@ Students recreating it on their own: see [STUDENTS.md](STUDENTS.md).
 | File | What it is |
 | --- | --- |
 | `sdl_class_demo.ipynb` | Jupyter notebook for the class demo, run cell by cell |
+| `sdl_usb_demo.ipynb` | The same demo with the real board over USB, with light and sound feedback |
+| `pico_usb.py` | `PicoLab` client: controls the Pico through the USB cable |
+| `pico_board.py` | The program for the Pico; `pico_usb.py` sends it automatically |
+| `USB_SETUP.md` | Step-by-step guide for the USB version |
+| `start_usb_notebook.command` | Double-click launcher on macOS for `sdl_usb_demo.ipynb` |
 | `sdl_client.py` | `LedLab` client: send RGB, receive 8 readings; reads `.env` |
 | `.env.example` | Template for your settings (`.env` itself is never committed) |
 | `wokwi/` | The simulated device for the Wokwi browser tab |
