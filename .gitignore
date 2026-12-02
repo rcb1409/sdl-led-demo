@@ -12,3 +12,6 @@ __marimo__/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# MicroPython download (Step 0c)
+*.uf2
